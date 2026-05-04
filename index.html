@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nandhakumar G — Senior Backend Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Nandhakumar G, a Senior Backend Engineer specialising in Node.js, TypeScript, PostgreSQL, microservices, and REST/GraphQL APIs — with React & Next.js frontend experience."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Nandhakumar G — Senior Backend Engineer" />
+    <meta property="og:description" content="Building robust APIs, microservices &amp; distributed systems" />
+    <meta property="og:type" content="website" />
+    <!-- Inline theme boot to prevent FOUC -->
+    <script>
+      (function () {
+        try {
+          var stored = JSON.parse(localStorage.getItem('portfolio-store') || '{}');
+          var theme = stored?.state?.theme || 'dark';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
