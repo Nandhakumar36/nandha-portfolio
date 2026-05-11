@@ -8,7 +8,7 @@ const Experience = memo(() => {
     <SectionWrapper id="experience" className="bg-surface/30">
       <SectionTitle
         title="Work Experience"
-        subtitle="My professional journey and key contributions"
+        subtitle="Professional journey building distributed systems, EV platforms, and SaaS products — click any card to expand details"
       />
       <Timeline items={profile.experience} />
     </SectionWrapper>

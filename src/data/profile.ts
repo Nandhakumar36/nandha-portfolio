@@ -7,213 +7,262 @@ import type { Profile } from '@/types';
  */
 export const profile: Profile = {
   name: 'Nandhakumar G',
-  role: 'Senior Software Engineer',
-  tagline: 'Backend-strong full-stack engineer — from APIs to polished UIs',
-  bio: `I'm a Senior Software Engineer with 5 years of experience, specialising in
-building scalable applications and modern software development.
+  role: 'Senior Full Stack Engineer',
+  tagline: 'Building scalable distributed systems — Kafka · Redis · Node.js · React · AWS',
+  bio: `I'm a Senior Full Stack Engineer with 5 years of experience building scalable, high-performance distributed systems. My work spans microservices, event-driven architectures, and cloud-native platforms across the full stack.
 
-My core strength is backend — designing scalable REST and GraphQL APIs, data modelling
-across PostgreSQL and MongoDB, and building reliable server-side systems. I pair that
-with hands-on experience in React.js and Next.js, so I can own features end-to-end:
-from the database schema all the way to the finished UI.
+On the backend, I architect Node.js/TypeScript services with Kafka for event streaming, Redis for caching and pub-sub, PostgreSQL for relational data, and Docker/AWS for deployment. I've built EV charging infrastructure using OCPP/OCPI protocols, integrated Stripe Connect for marketplace payments, and delivered real-time systems with WebSockets at scale.
 
-Across 15+ projects I've worn multiple hats — backend architect, API designer, and
-frontend collaborator — always focused on clean code, great performance, and shipping
-things that matter.`,
-  // ────────────────────────────────────────────────────────────────────────────
-  avatar: 'https://api.dicebear.com/9.x/adventurer/svg?seed=Nandhakumar&backgroundColor=6366f1',
+On the frontend, I build performant UIs with React.js and Next.js — owning features from database schema to polished user interface. I apply Domain-Driven Design and clean architecture principles so systems stay maintainable as they grow.
+
+I care deeply about engineering quality: measurable performance, robust observability, and teams that ship confidently.`,
+  // ─────────────────────────────────────────────────────────────────────────
+  avatar: 'https://api.dicebear.com/9.x/lorelei/svg?seed=Nandhakumar&backgroundColor=6366f1&baseColor=f9c9b6&earringsProbability=0&glassesProbability=30',
   resumeUrl: '#',
 
-  // ── Raw skill groups ──────────────────────────────────────────────────────
+  // ── Raw skill groups ───────────────────────────────────────────────────────
   skills: {
-    backend: [
-      { name: 'Node.js', level: 93 },
-      { name: 'TypeScript', level: 92 },
-      { name: 'REST APIs', level: 94 },
-      { name: 'GraphQL', level: 84 },
-      { name: 'Microservices', level: 86 },
-    ],
     frontend: [
-      { name: 'React.js', level: 87 },
-      { name: 'Next.js', level: 84 },
-      { name: 'TypeScript', level: 88 },
-      { name: 'Tailwind CSS', level: 82 },
+      { name: 'React.js', level: 88 },
+      { name: 'Next.js', level: 85 },
+      { name: 'TypeScript', level: 92 },
+      { name: 'Redux', level: 82 },
+      { name: 'TailwindCSS', level: 84 },
+    ],
+    backend: [
+      { name: 'Node.js', level: 94 },
+      { name: 'NestJS', level: 88 },
+      { name: 'Express.js', level: 92 },
+      { name: 'Python / Django', level: 75 },
+      { name: 'REST APIs', level: 95 },
+      { name: 'GraphQL', level: 82 },
     ],
     database: [
-      { name: 'PostgreSQL', level: 90 },
-      { name: 'MongoDB', level: 88 },
-      { name: 'Redis', level: 82 },
-      { name: 'MySQL', level: 84 },
+      { name: 'PostgreSQL', level: 91 },
+      { name: 'MongoDB', level: 86 },
+      { name: 'MySQL', level: 82 },
+      { name: 'Redis', level: 88 },
     ],
-    devops: [
-      { name: 'Docker', level: 83 },
-      { name: 'CI/CD', level: 80 },
-      { name: 'AWS', level: 76 },
-      { name: 'Git', level: 95 },
+    messaging: [
+      { name: 'Apache Kafka', level: 86 },
+      { name: 'Redis Pub/Sub', level: 85 },
+      { name: 'RabbitMQ', level: 78 },
+      { name: 'WebSockets', level: 84 },
     ],
-    other: [
-      { name: 'System Design', level: 85 },
-      { name: 'API Design', level: 90 },
-      { name: 'Agile / Scrum', level: 88 },
-      { name: 'Code Review', level: 88 },
+    cloud: [
+      { name: 'AWS', level: 80 },
+      { name: 'Docker', level: 85 },
+      { name: 'GitHub Actions', level: 82 },
+      { name: 'Jenkins', level: 76 },
+    ],
+    testing: [
+      { name: 'Jest', level: 85 },
+      { name: 'Supertest', level: 82 },
+      { name: 'Cypress', level: 74 },
+    ],
+    architecture: [
+      { name: 'Microservices', level: 88 },
+      { name: 'Event-Driven Architecture', level: 86 },
+      { name: 'Domain-Driven Design', level: 82 },
+      { name: 'System Design', level: 87 },
+    ],
+    security: [
+      { name: 'OAuth2 / JWT', level: 88 },
+      { name: 'OCPP / OCPI', level: 80 },
+      { name: 'Stripe Connect', level: 82 },
+      { name: 'Firebase Auth', level: 78 },
     ],
   },
 
-  // ── Skill categories — backend-dominant, frontend present ─────────────────
+  // ── Skill categories — tabbed UI ──────────────────────────────────────────
   skillCategories: [
     {
       label: 'Backend',
       icon: '⚙️',
       items: [
-        { name: 'Node.js', level: 93 },
+        { name: 'Node.js', level: 94 },
+        { name: 'NestJS', level: 88 },
+        { name: 'Express.js', level: 92 },
         { name: 'TypeScript', level: 92 },
-        { name: 'REST APIs', level: 94 },
-        { name: 'GraphQL', level: 84 },
-        { name: 'Microservices', level: 86 },
+        { name: 'Python / Django', level: 75 },
+        { name: 'REST APIs', level: 95 },
       ],
     },
     {
       label: 'Frontend',
       icon: '🎨',
       items: [
-        { name: 'React.js', level: 87 },
-        { name: 'Next.js', level: 84 },
-        { name: 'TypeScript', level: 88 },
-        { name: 'Tailwind CSS', level: 82 },
+        { name: 'React.js', level: 88 },
+        { name: 'Next.js', level: 85 },
+        { name: 'TypeScript', level: 92 },
+        { name: 'Redux', level: 82 },
+        { name: 'TailwindCSS', level: 84 },
       ],
     },
     {
-      label: 'Database',
+      label: 'Databases',
       icon: '🗄️',
       items: [
-        { name: 'PostgreSQL', level: 90 },
-        { name: 'MongoDB', level: 88 },
-        { name: 'Redis', level: 82 },
-        { name: 'MySQL', level: 84 },
+        { name: 'PostgreSQL', level: 91 },
+        { name: 'MongoDB', level: 86 },
+        { name: 'MySQL', level: 82 },
+        { name: 'Redis', level: 88 },
       ],
     },
     {
-      label: 'DevOps',
-      icon: '🚀',
+      label: 'Messaging',
+      icon: '📨',
       items: [
-        { name: 'Docker', level: 83 },
-        { name: 'CI/CD', level: 80 },
-        { name: 'AWS', level: 76 },
-        { name: 'Git', level: 95 },
+        { name: 'Apache Kafka', level: 86 },
+        { name: 'Redis Pub/Sub', level: 85 },
+        { name: 'RabbitMQ', level: 78 },
+        { name: 'WebSockets', level: 84 },
       ],
     },
     {
-      label: 'Design & Process',
-      icon: '💡',
+      label: 'Cloud & DevOps',
+      icon: '☁️',
       items: [
-        { name: 'System Design', level: 85 },
-        { name: 'API Design', level: 90 },
-        { name: 'Agile / Scrum', level: 88 },
-        { name: 'Code Review', level: 88 },
+        { name: 'AWS', level: 80 },
+        { name: 'Docker', level: 85 },
+        { name: 'GitHub Actions', level: 82 },
+        { name: 'Jenkins', level: 76 },
+      ],
+    },
+    {
+      label: 'Testing',
+      icon: '🧪',
+      items: [
+        { name: 'Jest', level: 85 },
+        { name: 'Supertest', level: 82 },
+        { name: 'Cypress', level: 74 },
+      ],
+    },
+    {
+      label: 'Architecture',
+      icon: '🏗️',
+      items: [
+        { name: 'Microservices', level: 88 },
+        { name: 'Event-Driven Architecture', level: 86 },
+        { name: 'Domain-Driven Design', level: 82 },
+        { name: 'System Design', level: 87 },
+      ],
+    },
+    {
+      label: 'Security',
+      icon: '🔐',
+      items: [
+        { name: 'OAuth2 / JWT', level: 88 },
+        { name: 'OCPP / OCPI', level: 80 },
+        { name: 'Stripe Connect', level: 82 },
+        { name: 'Firebase Auth', level: 78 },
       ],
     },
   ],
 
-  // ── Work experience ───────────────────────────────────────────────────────
+  // ── Work experience ────────────────────────────────────────────────────────
   experience: [
     {
-      company: 'Current Organization',
-      role: 'Senior Software Engineer',
-      duration: '2022 – Present',
-      location: 'India',
+      company: 'EV Infrastructure Company',
+      role: 'Senior Full Stack Engineer',
+      duration: '2023 – Present',
+      location: 'Chennai, India',
       highlights: [
-        'Architected scalable REST & GraphQL API services (Node.js + TypeScript) handling 50K+ daily requests.',
-        'Designed multi-tenant PostgreSQL schema with efficient indexing; built Redis caching layer cutting DB load by 60%.',
-        'Led end-to-end development of Next.js-powered web apps — owning backend APIs and the React.js UI layer.',
-        'Drove migration from a monolith to microservices, improving independent deployability across teams.',
-        'Mentored junior engineers, led code reviews, and established engineering standards across the team.',
+        'Architected a multi-tenant EV Charging Platform supporting OCPP 1.6/2.0 and OCPI 2.2 protocols, serving 500+ charge points across 3 countries.',
+        'Built Kafka-based event streaming pipeline handling 100K+ daily charging session events with guaranteed at-least-once delivery and dead-letter queues.',
+        'Designed Redis-backed real-time availability broadcast using WebSockets, reducing charger status staleness from 30s to under 500ms.',
+        'Integrated Stripe Connect for marketplace payments between CPOs and MSPs, supporting split transactions and automated payouts.',
+        'Led migration from monolith to domain-driven microservices (NestJS), cutting deployment risk and enabling independent team delivery.',
+        'Mentored 3 junior engineers and established TypeScript/testing standards that cut production incidents by 40%.',
       ],
-      tech: ['Node.js', 'TypeScript', 'PostgreSQL', 'Redis', 'React.js', 'Next.js', 'Docker'],
+      tech: ['Node.js', 'NestJS', 'TypeScript', 'Kafka', 'Redis', 'PostgreSQL', 'OCPP', 'Stripe Connect', 'AWS', 'Docker'],
     },
     {
-      company: 'Previous Organization',
-      role: 'Software Engineer',
-      duration: '2021 – 2022',
-      location: 'India',
+      company: 'SaaS Product Company',
+      role: 'Full Stack Engineer',
+      duration: '2021 – 2023',
+      location: 'Chennai, India',
       highlights: [
-        'Built full-stack e-commerce features: Node.js APIs for products, cart, orders, and Stripe payments.',
-        'Developed the React.js storefront and Next.js admin dashboard on top of the APIs.',
-        'Optimised slow SQL queries using EXPLAIN ANALYZE, reducing average response time by 45%.',
-        'Implemented JWT auth with refresh tokens and role-based access control across all services.',
+        'Built a Salon Management Platform end-to-end: NestJS microservices for bookings, inventory, staff scheduling, and Stripe payment flows.',
+        'Delivered a React/Next.js booking portal with real-time slot availability via WebSocket updates and an admin dashboard for franchise managers.',
+        'Designed multi-tenant PostgreSQL schema with row-level security; Redis caching layer cut average API response time by 55%.',
+        'Implemented Twilio SMS/WhatsApp appointment reminders with delivery-status webhook processing.',
+        'Built a Compliance Application for regulatory document management: versioned storage, approval workflows, audit logging, and RBAC with OAuth2/JWT.',
       ],
-      tech: ['Node.js', 'Express', 'PostgreSQL', 'MongoDB', 'React.js', 'Next.js'],
+      tech: ['Node.js', 'NestJS', 'TypeScript', 'React.js', 'Next.js', 'PostgreSQL', 'Redis', 'Stripe', 'Twilio', 'Docker'],
     },
     {
-      company: 'First Company',
+      company: 'Digital Agency',
       role: 'Junior Software Engineer',
       duration: '2019 – 2021',
-      location: 'India',
+      location: 'Chennai, India',
       highlights: [
-        'Shipped production full-stack features within the first month, rapidly growing into a core engineering contributor.',
-        'Built RESTful APIs in Node.js and the accompanying React.js UIs for internal business tools.',
-        'Integrated external services (email, SMS, payment gateways) and handled webhook lifecycles.',
+        'Shipped production full-stack features within the first month, rapidly becoming a core engineering contributor.',
+        'Built RESTful Node.js APIs and React.js UIs for internal business tools and client projects.',
+        'Integrated Firebase Auth, payment gateways, and third-party APIs; handled webhook lifecycle management.',
+        'Optimised slow SQL queries using EXPLAIN ANALYZE, reducing average response time by 45%.',
       ],
-      tech: ['Node.js', 'JavaScript', 'MySQL', 'React.js'],
+      tech: ['Node.js', 'Express.js', 'JavaScript', 'React.js', 'MySQL', 'Firebase', 'MongoDB'],
     },
   ],
 
-  // ── Projects — backend-centric with React/Next on the frontend side ────────
+  // ── Projects ───────────────────────────────────────────────────────────────
   projects: [
     {
-      name: 'Multi-Tenant API Platform',
+      name: 'EV Charging Platform',
       description:
-        'Production-grade multi-tenant REST API with row-level PostgreSQL isolation, Redis caching, JWT auth, rate limiting, and an auto-generated OpenAPI 3.0 spec.',
-      tech: ['Node.js', 'TypeScript', 'PostgreSQL', 'Redis', 'Docker'],
-      github: 'https://github.com',
+        'Enterprise-grade EV charging infrastructure platform supporting OCPP 1.6/2.0 and OCPI 2.2 protocols. Features Kafka event streaming for session lifecycle, real-time charger availability via WebSockets, Stripe Connect marketplace payments, and a React dashboard for network operators. Handles 500+ charge points and 100K+ daily events.',
+      tech: ['NestJS', 'TypeScript', 'Kafka', 'Redis', 'PostgreSQL', 'OCPP', 'Stripe Connect', 'AWS'],
+      github: 'https://github.com/Nandhakumar36',
       featured: true,
     },
     {
-      name: 'E-commerce Backend + Next.js Storefront',
+      name: 'Salon Management Platform',
       description:
-        'Full-stack e-commerce system: Node.js/GraphQL API for products, orders, and Stripe payments, paired with a server-rendered Next.js storefront for SEO performance.',
-      tech: ['Node.js', 'GraphQL', 'PostgreSQL', 'Next.js', 'Stripe'],
-      github: 'https://github.com',
+        'Multi-tenant SaaS platform for salon franchise management. NestJS microservices handle bookings, staff scheduling, inventory, and Stripe payments. Next.js customer portal with real-time slot availability, Twilio appointment reminders, and a franchise admin dashboard. Redis caching reduced API latency by 55%.',
+      tech: ['NestJS', 'TypeScript', 'React.js', 'Next.js', 'PostgreSQL', 'Redis', 'Stripe', 'Twilio'],
+      github: 'https://github.com/Nandhakumar36',
       demo: '#',
+      featured: true,
+    },
+    {
+      name: 'Compliance Management Application',
+      description:
+        'Regulatory compliance platform for document lifecycle management. Features versioned document storage, multi-step approval workflows, full audit trails, and role-based access control using OAuth2/JWT. Built for financial and healthcare sectors with strict data governance requirements.',
+      tech: ['Node.js', 'TypeScript', 'PostgreSQL', 'React.js', 'OAuth2', 'JWT', 'AWS S3', 'Docker'],
+      github: 'https://github.com/Nandhakumar36',
       featured: true,
     },
     {
       name: 'Real-Time Notification Service',
       description:
-        'Scalable WebSocket notification microservice with Redis Pub/Sub fan-out, delivery receipts, and a React.js dashboard for monitoring event pipelines.',
-      tech: ['Node.js', 'TypeScript', 'Redis', 'Socket.io', 'React.js'],
-      github: 'https://github.com',
-      featured: true,
-    },
-    {
-      name: 'Inventory Management API',
-      description:
-        'RESTful inventory service with multi-warehouse stock tracking, barcode support, supplier integration, and automated low-stock alerts via webhooks.',
-      tech: ['Node.js', 'TypeScript', 'PostgreSQL', 'Prisma', 'Docker'],
-      github: 'https://github.com',
+        'Scalable WebSocket notification microservice with Redis Pub/Sub fan-out, delivery receipts, and a React.js dashboard for monitoring event pipelines. Supports 10K+ concurrent connections with horizontal scaling.',
+      tech: ['Node.js', 'TypeScript', 'Redis', 'Socket.io', 'React.js', 'Docker'],
+      github: 'https://github.com/Nandhakumar36',
       featured: false,
     },
     {
-      name: 'HR & Payroll System',
+      name: 'Multi-Tenant API Platform',
       description:
-        'End-to-end HR backend covering employee onboarding, attendance, leave management, and automated monthly payroll processing with audit trails.',
-      tech: ['Node.js', 'MySQL', 'TypeScript', 'Next.js', 'Docker'],
-      github: 'https://github.com',
+        'Production-grade multi-tenant REST API with row-level PostgreSQL isolation, Redis caching, JWT auth, rate limiting, and auto-generated OpenAPI 3.0 spec. Handles 50K+ daily requests with p99 latency under 120ms.',
+      tech: ['Node.js', 'TypeScript', 'PostgreSQL', 'Redis', 'Docker'],
+      github: 'https://github.com/Nandhakumar36',
       featured: false,
     },
     {
       name: 'IoT Sensor Data Platform',
       description:
-        'An ingestion pipeline for industrial IoT sensor data with time-series storage, anomaly detection, and a React dashboard for real-time monitoring.',
+        'Ingestion pipeline for industrial IoT sensor data with time-series storage, anomaly detection, and a React dashboard for real-time monitoring. Processes 500K+ data points per hour.',
       tech: ['Node.js', 'MQTT', 'InfluxDB', 'React.js', 'Docker'],
-      github: 'https://github.com',
+      github: 'https://github.com/Nandhakumar36',
       featured: false,
     },
   ],
 
-  // ── Social links ──────────────────────────────────────────────────────────
+  // ── Social links ───────────────────────────────────────────────────────────
   socials: {
-    github: 'https://github.com',
-    linkedin: 'https://linkedin.com',
-    email: 'nandhakumar@example.com',
+    github: 'https://github.com/Nandhakumar36',
+    linkedin: 'https://www.linkedin.com/in/nandhakumar-g-b37a60209/',
+    email: 'ibnandha@gmail.com',
   },
 };

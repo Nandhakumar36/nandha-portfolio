@@ -5,9 +5,21 @@ import { profile } from '@/data/profile';
 const TYPING_ROLES = [
   profile.role,
   'Node.js & TypeScript Engineer',
+  'Kafka & Event-Driven Architect',
   'React & Next.js Developer',
-  'API & Database Specialist',
-  'Backend-Strong Full-Stack Dev',
+  'Distributed Systems Engineer',
+];
+
+const TECH_BADGES = [
+  'Node.js', 'TypeScript', 'Kafka', 'Redis', 'React.js',
+  'NestJS', 'PostgreSQL', 'AWS', 'Docker', 'Next.js',
+];
+
+const STATS = [
+  { value: '5+', label: 'Years Experience' },
+  { value: '100K+', label: 'Daily Events (Kafka)' },
+  { value: '10000+', label: 'Charge Points' },
+  { value: '55%', label: 'Latency Reduced' },
 ];
 
 /** Typewriter effect — cycles through role strings */
@@ -43,12 +55,9 @@ const Hero = memo(() => {
   const role = useTypewriter(TYPING_ROLES);
 
   return (
-    <section id="home" aria-label="Hero" className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section id="home" aria-label="Hero" className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
       {/* Background ambient blobs */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 overflow-hidden"
-      >
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
         <div className="absolute -top-40 -right-40 h-96 w-96 rounded-full bg-primary-600/20 blur-3xl animate-pulse" />
         <div className="absolute -bottom-40 -left-40 h-96 w-96 rounded-full bg-accent-500/15 blur-3xl animate-pulse" style={{ animationDelay: '1s' }} />
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[600px] w-[600px] rounded-full bg-primary-900/20 blur-3xl" />
@@ -60,7 +69,7 @@ const Hero = memo(() => {
         className="pointer-events-none absolute inset-0 opacity-5"
         style={{
           backgroundImage: `linear-gradient(var(--border-subtle) 1px, transparent 1px),
-            linear-gradient(90deg, var(--border-subtle) 1px, transparent 1px)`,
+                            linear-gradient(90deg, var(--border-subtle) 1px, transparent 1px)`,
           backgroundSize: '64px 64px',
         }}
       />
@@ -120,17 +129,39 @@ const Hero = memo(() => {
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.65 }}
-          className="text-secondary-token text-base md:text-lg max-w-xl mx-auto mb-10"
+          className="text-secondary-token text-base md:text-lg max-w-xl mx-auto mb-8"
         >
           {profile.tagline}
         </motion.p>
+
+        {/* Tech badge strip */}
+        <motion.div
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.75 }}
+          className="flex flex-wrap justify-center gap-2 mb-10"
+          aria-label="Core technologies"
+        >
+          {TECH_BADGES.map((badge, i) => (
+            <motion.span
+              key={badge}
+              initial={{ opacity: 0, scale: 0.8 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ delay: 0.8 + i * 0.05 }}
+              whileHover={{ scale: 1.1, y: -2 }}
+              className="px-3 py-1 text-xs font-medium rounded-full bg-primary-500/10 border border-primary-500/25 text-primary-300 cursor-default"
+            >
+              {badge}
+            </motion.span>
+          ))}
+        </motion.div>
 
         {/* CTA Buttons */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.8 }}
-          className="flex flex-wrap justify-center gap-4"
+          transition={{ delay: 0.9 }}
+          className="flex flex-wrap justify-center gap-4 mb-12"
         >
           <motion.a
             id="hero-view-work"
@@ -141,11 +172,7 @@ const Hero = memo(() => {
             }}
             whileHover={{ scale: 1.05, boxShadow: '0 0 30px rgba(99,102,241,0.5)' }}
             whileTap={{ scale: 0.97 }}
-            className="
-              px-8 py-3 rounded-xl font-semibold text-sm
-              bg-primary-500 text-white
-              hover:bg-primary-400 transition-colors duration-200
-            "
+            className="px-8 py-3 rounded-xl font-semibold text-sm bg-primary-500 text-white hover:bg-primary-400 transition-colors duration-200"
           >
             View My Work
           </motion.a>
@@ -158,23 +185,41 @@ const Hero = memo(() => {
               rel="noopener noreferrer"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.97 }}
-              className="
-                px-8 py-3 rounded-xl font-semibold text-sm
-                border border-subtle text-primary-token
-                glass-card hover:border-primary-500/50 transition-colors duration-200
-              "
+              className="px-8 py-3 rounded-xl font-semibold text-sm border border-subtle text-primary-token glass-card hover:border-primary-500/50 transition-colors duration-200"
             >
               Download Resume ↗
             </motion.a>
           )}
         </motion.div>
 
+        {/* Metrics stat cards */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 1.0 }}
+          className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-10 max-w-2xl mx-auto"
+        >
+          {STATS.map((stat, i) => (
+            <motion.div
+              key={stat.label}
+              initial={{ opacity: 0, scale: 0.9 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ delay: 1.05 + i * 0.08 }}
+              whileHover={{ scale: 1.04 }}
+              className="glass-card p-4 text-center hover:glow-primary transition-all duration-300"
+            >
+              <div className="text-2xl font-extrabold gradient-text">{stat.value}</div>
+              <div className="text-xs text-muted-token mt-1 leading-tight">{stat.label}</div>
+            </motion.div>
+          ))}
+        </motion.div>
+
         {/* Social links */}
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{ delay: 1 }}
-          className="mt-10 flex justify-center gap-6"
+          transition={{ delay: 1.1 }}
+          className="flex justify-center gap-6"
         >
           {profile.socials.github && (
             <a
@@ -185,7 +230,6 @@ const Hero = memo(() => {
               aria-label="GitHub profile"
               className="text-muted-token hover:text-primary-token transition-colors text-xl"
             >
-              {/* GitHub SVG */}
               <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
               </svg>

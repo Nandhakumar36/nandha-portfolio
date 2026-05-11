@@ -52,7 +52,7 @@ const Skills = memo(() => {
     <SectionWrapper id="skills">
       <SectionTitle
         title="Skills & Expertise"
-        subtitle="Technologies I work with every day to build production systems"
+        subtitle="8 categories covering the full distributed systems stack — from frontend to event streaming"
       />
 
       {/* Category Tabs */}

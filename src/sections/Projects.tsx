@@ -6,7 +6,7 @@ import Tag from '@/components/Tag';
 import { profile } from '@/data/profile';
 import type { Project } from '@/types';
 
-// ─── ProjectCard ─────────────────────────────────────────────────────────────
+// ─── ProjectCard ──────────────────────────────────────────────────────────────
 const ProjectCard = memo(({ project }: { project: Project }) => (
   <Card className="flex flex-col h-full">
     <div className="flex items-start justify-between mb-3">
@@ -66,7 +66,7 @@ const ProjectCard = memo(({ project }: { project: Project }) => (
 
 ProjectCard.displayName = 'ProjectCard';
 
-// ─── Projects Section ─────────────────────────────────────────────────────────
+// ─── Projects Section ──────────────────────────────────────────────────────────
 const Projects = memo(() => {
   const [showAll, setShowAll] = useState(false);
 
@@ -79,14 +79,11 @@ const Projects = memo(() => {
     <SectionWrapper id="projects">
       <SectionTitle
         title="Projects"
-        subtitle="A selection of work I'm proud of"
+        subtitle="Engineering case studies — scalable architecture, real-world impact, production-grade systems"
       />
 
       <AnimatePresence mode="popLayout">
-        <motion.div
-          layout
-          className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
-        >
+        <motion.div layout className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {displayedProjects.map((project) => (
             <motion.div
               key={project.name}
@@ -109,12 +106,7 @@ const Projects = memo(() => {
             onClick={() => setShowAll(true)}
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.97 }}
-            className="
-              px-7 py-3 rounded-xl text-sm font-semibold
-              glass-card border border-subtle text-secondary-token
-              hover:text-primary-token hover:border-primary-500/50
-              transition-all duration-200 cursor-pointer
-            "
+            className="px-7 py-3 rounded-xl text-sm font-semibold glass-card border border-subtle text-secondary-token hover:text-primary-token hover:border-primary-500/50 transition-all duration-200 cursor-pointer"
           >
             View All Projects →
           </motion.button>

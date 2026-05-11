@@ -66,7 +66,7 @@ const Contact = memo(() => {
     <SectionWrapper id="contact" className="bg-surface/30">
       <SectionTitle
         title="Get In Touch"
-        subtitle="Have a project or opportunity? I'd love to hear from you."
+        subtitle="Open to senior engineering roles and interesting distributed systems challenges — let's connect"
       />
 
       <div className="max-w-3xl mx-auto grid md:grid-cols-5 gap-10">
@@ -78,7 +78,7 @@ const Contact = memo(() => {
           <div>
             <h3 className="text-lg font-semibold text-primary-token mb-1">Let&apos;s Talk</h3>
             <p className="text-secondary-token text-sm leading-relaxed">
-              I&apos;m currently open to senior engineering roles and interesting consulting projects.
+              I&apos;m currently open to senior engineering roles, consulting, and interesting distributed systems projects.
             </p>
           </div>
 
@@ -123,6 +123,20 @@ const Contact = memo(() => {
                   in
                 </span>
                 LinkedIn
+              </a>
+            )}
+            {profile.resumeUrl && (
+              <a
+                href={profile.resumeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                id="contact-resume-download"
+                className="flex items-center gap-3 text-secondary-token hover:text-primary-token transition-colors text-sm"
+              >
+                <span className="h-8 w-8 rounded-lg bg-accent-500/15 border border-accent-500/30 flex items-center justify-center text-accent-400">
+                  ↓
+                </span>
+                Download Resume
               </a>
             )}
           </div>
